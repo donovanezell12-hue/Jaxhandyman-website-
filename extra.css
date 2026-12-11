@@ -1,0 +1,40 @@
+/* ===== extra.css: new parts (hero, photo cards, price menu, gallery, lightbox) ===== */
+.hero2{padding:34px 20px 8px;background:radial-gradient(900px 400px at 85% -10%,rgba(232,99,26,.14),transparent 60%)}
+.hero2-in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.hero2 h1{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(44px,8vw,84px);line-height:.95;letter-spacing:-.01em;margin:10px 0 12px}
+.hero2-pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero2-pics img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--bd)}
+.hero2-pics img:first-child{grid-row:span 2;aspect-ratio:auto;min-height:100%}
+.fine{font-size:12px;color:var(--mu);margin-top:10px}
+@media(max-width:900px){.hero2-in{grid-template-columns:1fr}.hero2-pics{grid-template-columns:repeat(3,1fr)}.hero2-pics img:first-child{grid-row:auto;aspect-ratio:3/4}.hero2-pics img:nth-child(4){display:none}.hero2 h1{font-size:clamp(40px,12vw,64px)}}
+@media(max-width:480px){.hero-stats{grid-template-columns:1fr 1fr!important;gap:14px}}
+.pagehead{padding-bottom:6px}
+.nav-links a.on{color:#fff}
+.svc-from{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:20px;color:var(--or);margin:2px 0 8px}
+.svc-price-tag{display:inline-block;margin-top:8px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:17px;color:var(--or)}
+.svc-prices{margin:12px 0 4px;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.svc-prices div{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;font-size:14px;border-bottom:1px solid var(--bd)}
+.svc-prices div:last-child{border-bottom:none}.svc-prices b{color:#fff;font-weight:700;white-space:nowrap}
+.svc-stage{position:absolute;left:12px;top:12px;background:var(--or);color:#fff;font-weight:700;font-size:12px;padding:4px 10px;border-radius:20px;z-index:3;letter-spacing:.03em}
+.svc-count{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:4px 9px;border-radius:20px;z-index:3}
+.pr-list{display:grid;gap:10px}
+.pr{background:var(--char);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.pr-h{width:100%;display:grid;grid-template-columns:34px 1fr auto 18px;gap:12px;align-items:center;padding:14px 16px;text-align:left;color:#fff}
+.pr-ic{font-size:22px}.pr-n{font-weight:700;font-size:16px;line-height:1.2}.pr-t{font-size:12.5px;color:var(--mu);margin-top:2px}
+.pr-f{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:19px;color:var(--or);white-space:nowrap}
+.pr-chev{color:var(--mu);transition:transform .2s}.pr.open .pr-chev{transform:rotate(90deg)}
+.pr-b{display:none;padding:0 16px 16px}.pr.open .pr-b{display:block}
+.pr-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--bd);font-size:14.5px}.pr-row b{white-space:nowrap}
+.pr-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pr-act .btn{padding:10px 16px;font-size:14px}
+@media(max-width:480px){.pr-h{grid-template-columns:30px 1fr auto 14px;gap:9px;padding:13px 12px}.pr-f{font-size:17px}}
+.gal-h{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;margin:30px 0 12px}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal-it{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--bd);aspect-ratio:3/4;padding:0;background:var(--ch2)}
+.gal-it img{width:100%;height:100%;object-fit:cover}.gal-it span{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.7);color:#fff;font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:14px}
+.lb{position:fixed;inset:0;background:rgba(10,11,13,.96);z-index:600;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+.lb[hidden]{display:none}.lb img{max-width:100%;max-height:82vh;border-radius:10px}.lb-cap{color:#fff;margin-top:10px;font-weight:600}
+.lb-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:var(--ch3);color:#fff;font-size:18px}
+.foot-copy{max-width:1160px;margin:22px auto 0;padding:0 24px;color:var(--mu);font-size:13px}
+.svc-card{color:#fff;text-align:left}
+.svc-card .svc-name{color:#fff}
+.svc-price-tag{display:block;margin:8px 0 6px}
