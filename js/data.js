@@ -571,3 +571,9 @@ window.PRICING=[
   "card": "outdoor"
  }
 ];
+window.PRICE_BENCHMARK={
+ "text": "Published market benchmark: Angi lists handyman labor at about $60–$125 per hour (2026). Jacksonville-specific project averages vary by size, materials and access.",
+ "source": "https://www.angi.com/articles/how-much-does-it-cost-hire-handyman.htm",
+ "sourceLabel": "Angi — How Much Does a Handyman Cost?",
+ "checked": "December 2026"
+};

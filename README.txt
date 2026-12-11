@@ -33,5 +33,5 @@ LEFT OUT ON PURPOSE (ask C to add back)
 
 STILL TO DO
 - TV Mounting has no photo card yet (price row only). Add 2 or 3 finished-TV photos and it gets a card.
-- Real market-average Jacksonville prices beside your prices (with source and date).
-- Move the site onto GitHub and point jaxhandymanfl.com at it (never show the netlify.app address).
+- A Jacksonville-specific project market average can replace the published Angi benchmark once verified local data is available.
+- Publish through GitHub Pages and point jaxhandymanfl.com to the Pages address (never show the netlify.app address).

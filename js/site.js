@@ -50,6 +50,10 @@
       var photo=p.card?'<button type="button" class="btn btn-dk" onclick="openSvc(\''+p.card+'\')">📷 See Photos</button>':'';
       return '<div class="pr" id="pr-'+p.id+'"><button type="button" class="pr-h" aria-expanded="false"><span class="pr-ic">'+p.icon+'</span><span><div class="pr-n">'+esc(p.name)+'</div><div class="pr-t">'+esc(p.tag)+'</div></span><span class="pr-f">'+esc(p.from_)+'</span><span class="pr-chev">›</span></button><div class="pr-b">'+rows+'<div class="pr-act"><a class="btn btn-or" href="tel:'+C.tel+'">📞 Call</a><a class="btn btn-dk" href="sms:'+C.tel+'">💬 Text</a><a class="btn btn-em" href="'+mail('Free Estimate Request - '+p.name)+'">📧 Free Estimate</a>'+photo+'</div></div></div>';
     }).join('');
+    var benchmark=window.PRICE_BENCHMARK;
+    if(benchmark){
+      pl.insertAdjacentHTML('beforeend','<p class="fine" style="margin-top:14px">'+esc(benchmark.text)+' <a href="'+esc(benchmark.source)+'" target="_blank" rel="noopener noreferrer">'+esc(benchmark.sourceLabel)+'</a> · Checked '+esc(benchmark.checked)+'.</p>');
+    }
     $$('.pr-h',pl).forEach(function(h){h.addEventListener('click',function(){var d=h.parentNode,o=!d.classList.contains('open');d.classList.toggle('open',o);h.setAttribute('aria-expanded',o)})});
   }
   // ----- gallery page -----
