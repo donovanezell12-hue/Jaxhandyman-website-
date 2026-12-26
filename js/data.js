@@ -4,7 +4,7 @@ window.CONTACT={
  "owner": "Donovan",
  "phone": "(904) 526-6880",
  "tel": "9045266880",
- "email": "hdaiofficial@gmail.com",
+ "email": "donovanezell12@gmail.com",
  "site": "jaxhandymanfl.com",
  "facebook": "https://www.facebook.com/profile.php?id=61565374264921",
  "nextdoor": "https://nextdoor.com/!LFGXYJ",
@@ -12,12 +12,41 @@ window.CONTACT={
 };
 window.CARDS=[
  {
+  "id": "tv",
+  "icon": "\ud83d\udcfa",
+  "name": "TV Mounting",
+  "price": "tv",
+  "desc": "Your TV mounted level and secure, on a standard wall or above the fireplace. Cord concealment available.",
+  "photos": [
+   [
+    "photos/tv-mount-1.jpg",
+    ""
+   ]
+  ]
+ },
+ {
   "id": "furn",
   "icon": "\ud83e\ude91",
   "name": "Furniture & Cabinet Assembly",
   "price": "furn",
   "desc": "Fast, solid builds: IKEA, Wayfair, Amazon, any brand, any room. Beds, dressers, tables, shelving, recliners and garage cabinets.",
   "photos": [
+   [
+    "photos/bunk-bed-assembly-1.jpg",
+    "Bunk bed"
+   ],
+   [
+    "photos/bookcase-assembly-1.jpg",
+    "Bookcase"
+   ],
+   [
+    "photos/gym-rack-assembly-1.jpg",
+    "Gym rack"
+   ],
+   [
+    "photos/storage-cabinets-1.jpg",
+    "Storage cabinets"
+   ],
    [
     "photos/furniture-assembly-parts.jpg",
     "Parts laid out"
@@ -51,7 +80,7 @@ window.CARDS=[
     ""
    ],
    [
-    "photos/furniture-assembly-5.jpg",
+    "photos/plumbing-1.jpg",
     ""
    ],
    [
@@ -132,11 +161,15 @@ window.CARDS=[
   "desc": "Sinks, faucets, vanities and under-sink drains. Minor plumbing only, free estimate.",
   "photos": [
    [
+    "photos/faucet-install-1.jpg",
+    "Faucet"
+   ],
+   [
     "photos/vanity-sink-plumbing-1.jpg",
     ""
    ],
    [
-    "photos/plumbing-1.jpg",
+    "photos/furniture-assembly-5.jpg",
     ""
    ],
    [
@@ -163,6 +196,31 @@ window.CARDS=[
    [
     "photos/hose-reel-install-1.jpg",
     ""
+   ]
+  ]
+ },
+ {
+  "id": "builtin",
+  "icon": "\ud83d\uddc4\ufe0f",
+  "name": "TV Frames, Cabinets & Built-Ins",
+  "price": "builtin",
+  "desc": "A custom-fit look for your TV wall, living room or garage. Choose ready-made cabinets for a faster install, or have it built from scratch. Either way it is fitted and trimmed to your wall.",
+  "photos": [
+   [
+    "photos/slat-wall-1.jpg",
+    "Slat wall panels"
+   ],
+   [
+    "photos/display-cabinet-assembly-1.jpg",
+    "Ready-made cabinet"
+   ],
+   [
+    "photos/tv-built-in-progress-1.jpg",
+    "TV frame, in progress"
+   ],
+   [
+    "photos/tv-built-in-before-1.jpg",
+    "TV frame, before"
    ]
   ]
  }
@@ -200,7 +258,7 @@ window.PRICING=[
     "price": "+$25\u2013$50"
    }
   ],
-  "card": ""
+  "card": "tv"
  },
  {
   "id": "furn",
@@ -502,38 +560,26 @@ window.PRICING=[
   "card": ""
  },
  {
-  "id": "light",
-  "icon": "\ud83d\udca1",
-  "name": "Light Fixture Swap",
-  "from_": "From $50",
-  "tag": "Standard ceiling or wall",
+  "id": "builtin",
+  "icon": "\ud83d\uddc4\ufe0f",
+  "name": "TV Frames, Cabinets & Built-Ins",
+  "from_": "Free estimate",
+  "tag": "Ready-made or built from scratch, fitted to your wall",
   "ranges": [
    {
-    "label": "Standard ceiling light",
-    "price": "$50\u2013$70"
+    "label": "Trimmed frame around a wall TV",
+    "price": "Free estimate"
    },
    {
-    "label": "Ceiling fan (no wiring)",
-    "price": "$65\u2013$90"
+    "label": "Ready-made cabinets, fitted and trimmed",
+    "price": "Free estimate"
    },
    {
-    "label": "Ceiling fan + new box",
-    "price": "$90\u2013$130"
-   },
-   {
-    "label": "Vanity / bathroom bar",
-    "price": "$55\u2013$80"
-   },
-   {
-    "label": "Pendant light (single)",
-    "price": "$60\u2013$85"
-   },
-   {
-    "label": "Outdoor light fixture",
-    "price": "$55\u2013$80"
+    "label": "Cabinets or built-ins made from scratch",
+    "price": "Free estimate"
    }
   ],
-  "card": ""
+  "card": "builtin"
  },
  {
   "id": "other",
