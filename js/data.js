@@ -97,6 +97,10 @@ window.CARDS=[
   "desc": "Wood gates built to fit, repaired or replaced, plus fence sections and posts.",
   "photos": [
    [
+    "photos/gate-fence-3.jpg",
+    "Finished"
+   ],
+   [
     "photos/gate-fence-4.jpg",
     "Before"
    ],
@@ -123,10 +127,6 @@ window.CARDS=[
    [
     "photos/gate-fence-2.jpg",
     ""
-   ],
-   [
-    "photos/gate-fence-3.jpg",
-    "Finished"
    ]
   ]
  },

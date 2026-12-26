@@ -38,3 +38,16 @@
 .svc-card{color:#fff;text-align:left}
 .svc-card .svc-name{color:#fff}
 .svc-price-tag{display:block;margin:8px 0 6px}
+
+/* ===== custom builds page ===== */
+.cb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+@media(min-width:1000px){.cb-grid{grid-template-columns:repeat(4,1fr)}}
+.cb-card{background:var(--ch2);border:1px solid var(--bd);border-radius:16px;overflow:hidden;padding-bottom:16px}
+.cb-art svg{display:block;width:100%;height:auto}
+.cb-t{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;line-height:1.15;margin:14px 16px 4px}
+.cb-card p{margin:0 16px;font-size:14.5px;color:#a7b1c2;line-height:1.5}
+.cb-jobs .gal-it{aspect-ratio:4/3}.cb-jobs{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cb-band{padding-top:48px;padding-bottom:48px}
+.cb-band-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+@media(max-width:1040px){.nav-links{display:none!important}.hbg{display:flex!important}}
+.cb-ways{margin-top:0!important}@media(min-width:900px){.cb-ways{grid-template-columns:repeat(3,1fr)!important}}
